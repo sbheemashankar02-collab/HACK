@@ -1,0 +1,5 @@
+{
+  "name": "Tic Tac Toe Pro",
+  "description": "A polished Tic Tac Toe game with single-player AI (Gemini), local multiplayer, and score tracking.",
+  "requestFramePermissions": []
+}
